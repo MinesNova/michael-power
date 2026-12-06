@@ -15,3 +15,15 @@ Test run: `./gradlew runClient`
 - Hit: sets target on fire; +8 magic damage to undead
 - Right-click: Holy Smite - lightning + fire + 30 damage on all hostile mobs within 14 blocks (10s cooldown)
 - Unbreakable, fireproof
+
+## Build without installing anything (GitHub Actions)
+Upload this project to a new GitHub repo -> Actions tab -> "Build mod" -> Run workflow.
+When it finishes, download the `michael_power-jar` artifact (contains the .jar).
+
+## Skills (hold R to open the wheel, release/click to choose, right-click to cast)
+1. Holy Smite - lightning on all hostile mobs nearby (10s)
+2. Celestial Dash - angel-wing dash that damages enemies in the path (3s)
+3. Flame Nova - expanding holy-fire shockwave, knockback (8s)
+4. Aegis of Heaven - golden barrier: absorption/resistance/regen, heals nearby players (20s)
+5. Pillar of Light - column of light where you look, damages and launches enemies (12s)
+The key can be changed in Options > Controls > Power of Michael.
