@@ -4,5 +4,22 @@
   "tooltip.michael_power.sword.1": "Archangel's Blessing: flight, no fall damage",
   "tooltip.michael_power.sword.2": "Passive: Strength, Resistance, Fire Resistance, Regeneration",
   "tooltip.michael_power.sword.3": "Sets enemies ablaze, deals bonus damage to undead",
-  "tooltip.michael_power.sword.4": "Right-click: Holy Smite (10s cooldown)"
+  "tooltip.michael_power.sword.4": "Hold R: skill wheel. Right-click: cast chosen skill",
+
+  "key.michael_power.wheel": "Open Skill Wheel",
+  "key.categories.michael_power": "Power of Michael",
+  "gui.michael_power.hint": "Move the mouse to choose - release the key or click to confirm",
+  "message.michael_power.selected": "Skill: %s",
+  "message.michael_power.cooldown": "%s is recharging: %s s",
+
+  "skill.michael_power.holy_smite": "Holy Smite",
+  "skill.michael_power.holy_smite.desc": "Lightning strikes every hostile mob around you",
+  "skill.michael_power.celestial_dash": "Celestial Dash",
+  "skill.michael_power.celestial_dash.desc": "Burst forward on angel wings, damaging foes in your path",
+  "skill.michael_power.flame_nova": "Flame Nova",
+  "skill.michael_power.flame_nova.desc": "A huge shockwave of holy fire that blasts enemies away",
+  "skill.michael_power.aegis_of_heaven": "Aegis of Heaven",
+  "skill.michael_power.aegis_of_heaven.desc": "Golden barrier: absorption, resistance and healing for allies",
+  "skill.michael_power.pillar_of_light": "Pillar of Light",
+  "skill.michael_power.pillar_of_light.desc": "Call down a column of judgement where you look"
 }

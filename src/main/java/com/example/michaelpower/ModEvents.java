@@ -1,6 +1,7 @@
 package com.example.michaelpower;
 
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -28,6 +29,7 @@ public class ModEvents {
 
         CompoundTag data = player.getPersistentData();
         boolean grantedByUs = data.getBoolean(FLIGHT_TAG);
+        ServerLevel level = player.serverLevel();
 
         if (holdsSword(player)) {
             if (!player.getAbilities().mayfly) {
@@ -41,6 +43,14 @@ public class ModEvents {
                 player.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 80, 0, true, false));
                 player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 80, 0, true, false));
             }
+            // Halo above the head
+            if (player.tickCount % 3 == 0) {
+                SkillEffects.halo(level, player);
+            }
+            // Wings while flying
+            if (player.getAbilities().flying && player.tickCount % 4 == 0) {
+                SkillEffects.wings(level, player, 8, false);
+            }
         } else if (grantedByUs) {
             data.putBoolean(FLIGHT_TAG, false);
             if (!player.isCreative() && !player.isSpectator()) {
@@ -48,6 +58,11 @@ public class ModEvents {
                 player.getAbilities().flying = false;
                 player.onUpdateAbilities();
             }
+        }
+
+        // Aegis of Heaven aura
+        if (level.getGameTime() < data.getLong(SkillEffects.AEGIS_TAG) && player.tickCount % 3 == 0) {
+            SkillEffects.shell(level, player, 14, 1.7, player.tickCount * 0.1);
         }
     }
 

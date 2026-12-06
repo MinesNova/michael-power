@@ -4,5 +4,22 @@
   "tooltip.michael_power.sword.1": "พรเทวทูต: บินได้ ไม่เจ็บจากการตกที่สูง",
   "tooltip.michael_power.sword.2": "ติดตัว: พลังโจมตี, ต้านทาน, ทนไฟ, ฟื้นฟูเลือด",
   "tooltip.michael_power.sword.3": "จุดไฟเผาศัตรู และสร้างความเสียหายเพิ่มต่ออันเดด",
-  "tooltip.michael_power.sword.4": "คลิกขวา: อสนีบาตศักดิ์สิทธิ์ (คูลดาวน์ 10 วินาที)"
+  "tooltip.michael_power.sword.4": "กด R ค้าง: วงล้อสกิล / คลิกขวา: ใช้สกิลที่เลือก",
+
+  "key.michael_power.wheel": "เปิดวงล้อสกิล",
+  "key.categories.michael_power": "พลังของมิคาเอล",
+  "gui.michael_power.hint": "ขยับเมาส์เพื่อเลือก - ปล่อยปุ่มหรือคลิกเพื่อยืนยัน",
+  "message.michael_power.selected": "สกิล: %s",
+  "message.michael_power.cooldown": "%s กำลังชาร์จ: %s วินาที",
+
+  "skill.michael_power.holy_smite": "อสนีบาตศักดิ์สิทธิ์",
+  "skill.michael_power.holy_smite.desc": "ฟ้าผ่าใส่มอนสเตอร์ทุกตัวรอบตัวคุณ",
+  "skill.michael_power.celestial_dash": "พุ่งทะยานด้วยปีกสวรรค์",
+  "skill.michael_power.celestial_dash.desc": "พุ่งไปข้างหน้าด้วยปีกเทวทูต สร้างความเสียหายศัตรูที่ขวางทาง",
+  "skill.michael_power.flame_nova": "ระเบิดเพลิงสวรรค์",
+  "skill.michael_power.flame_nova.desc": "คลื่นไฟศักดิ์สิทธิ์ขนาดใหญ่ที่ผลักศัตรูกระเด็น",
+  "skill.michael_power.aegis_of_heaven": "โล่แห่งสวรรค์",
+  "skill.michael_power.aegis_of_heaven.desc": "เกราะแสงทอง: โล่ดูดซับ ต้านทาน และฟื้นเลือดให้พวกพ้อง",
+  "skill.michael_power.pillar_of_light": "เสาแสงพิพากษา",
+  "skill.michael_power.pillar_of_light.desc": "เรียกเสาแสงลงมาตรงจุดที่คุณมอง"
 }
