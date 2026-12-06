@@ -1,0 +1,8 @@
+{
+  "item.michael_power.sword_of_michael": "Sword of Michael",
+  "itemGroup.michael_power": "Power of Michael",
+  "tooltip.michael_power.sword.1": "Archangel's Blessing: flight, no fall damage",
+  "tooltip.michael_power.sword.2": "Passive: Strength, Resistance, Fire Resistance, Regeneration",
+  "tooltip.michael_power.sword.3": "Sets enemies ablaze, deals bonus damage to undead",
+  "tooltip.michael_power.sword.4": "Right-click: Holy Smite (10s cooldown)"
+}
